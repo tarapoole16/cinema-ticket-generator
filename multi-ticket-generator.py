@@ -1,7 +1,9 @@
+"""
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 Author:Tara Poole
 Module: Software Development Fundamentals SDEVH1001
 CA2 Multiple Cinema Ticket Booking Application
-Description: The aim of this program is to keep prompting the user purchase as many tickets as needed. The program should use a while loop to allow the user to book multiple tickets and output a reciept for each ticket booked.
+Description: The aim of this program is to keep prompting the user purchase as many tickets as needed. The program should use a while loop to allow the user to book multiple tickets and output a receipt for each ticket booked.
 
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 """
