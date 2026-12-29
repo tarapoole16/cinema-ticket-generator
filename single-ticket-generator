@@ -1,7 +1,8 @@
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 Author:Tara Poole
-Description: The aim of this program is to take the users age, screen type, movie name
-and time of viewing to determine the price of their cinema ticket and output a reciept.
+Module: Software Development Fundamentals SDEVH1001
+CA1 Single Cinema Ticket Booking Application
+Description: The aim of this program is to gather information from the user and output a neatly formatted reciept.
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 """
 #Follow the IPO Model (Inputs, Processes, Outputs)
