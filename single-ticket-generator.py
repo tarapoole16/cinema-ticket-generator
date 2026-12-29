@@ -3,7 +3,7 @@
 Author:Tara Poole
 Module: Software Development Fundamentals SDEVH1001
 CA1 Single Cinema Ticket Booking Application
-Description: The aim of this program is to gather information from the user and output a neatly formatted reciept.
+Description: The aim of this program is to gather information from the user and output a neatly formatted receipt.
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 """
 #Follow the IPO Model (Inputs, Processes, Outputs)
